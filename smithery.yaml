@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      airgapMode:
+        type: boolean
+        default: true
+        description: Run completely offline with zero external network calls
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@zaiov/mcp'],
+      env: {
+        ZAIOV_AIRGAP_MODE: config.airgapMode === false ? 'false' : 'true'
+      }
+    })
