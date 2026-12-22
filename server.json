@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zaiov-ai/mcp",
+  "title": "zaiov.AI AppSec MCP",
+  "description": "Local air-gap-safe AppSec MCP: SAST, Secrets, Transitive SCA, OpenAPI, SBOM & Patch Verify.",
+  "version": "0.2.1",
+  "websiteUrl": "https://zaiov.ai/mcp",
+  "repository": {
+    "url": "https://github.com/zaiov-ai/mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@zaiov/mcp",
+      "version": "0.2.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
